@@ -1,7 +1,7 @@
 export type SiteConfig = typeof siteConfig;
 
 export const siteConfig = {
-  name: "Capture the Postman",
+  name: "Capture the Postman 2.0",
   description:
     "A user interface that communicates with a pre-existing backend system for testing API endpoints.",
 };

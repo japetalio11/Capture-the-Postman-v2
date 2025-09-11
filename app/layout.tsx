@@ -43,7 +43,7 @@ export default function RootLayout({
                 isExternal
                 className="flex items-center gap-1 text-current"
                 href="https://github.com/japetalio11"
-                title="heroui.com homepage"
+                title="github page"
               >
                 <span className="text-default-600 text-sm">UI by</span>
                 <p className="text-primary text-sm">Joseph Angelo Q. Petalio</p>
